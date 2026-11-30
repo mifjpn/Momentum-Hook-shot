@@ -40,7 +40,12 @@ Running `build_bedrock.ps1` outputs the following files directly under `bedrock/
 #### GeyserMC (Velocity / Paper) Setup
 1. Extract `Momentum-HookShot-Geyser-ConfigPack.zip` directly into your Geyser data directory (e.g., `plugins/Geyser-Velocity/`).
    - For manual placement, place `.mcpack` in `packs/` and `momentum_hookshot.json` in `custom_mappings/` (do **not** put `momentum_hookshot.json` inside `packs/`).
-2. In Geyser's `config.yml`, set `enable-custom-content: true` and `force-resource-packs: true`.
+2. In Geyser's `config.yml` (`config-version: 5`), locate the existing `gameplay:` section and set both `enable-custom-content` and `force-resource-packs` to `true` (moved from the root level since `config-version: 5`; do **not** append them at the root level or create a second `gameplay:` section):
+   ```yaml
+   gameplay:
+     enable-custom-content: true
+     force-resource-packs: true
+   ```
 3. Restart Velocity (or the server running Geyser). Geyser will automatically load `custom_mappings/momentum_hookshot.json` on startup and deliver the `.mcpack` to connecting Bedrock clients.
 
 ### Credits & Libraries
@@ -96,7 +101,12 @@ This project is licensed under the **Creative Commons Attribution-ShareAlike 4.0
 #### GeyserMC（Velocity / Paper）への導入手順
 1. `Momentum-HookShot-Geyser-ConfigPack.zip` を Geyser のデータフォルダ（例: `plugins/Geyser-Velocity/`）直下に展開します。
    - 個別に配置する場合は、`.mcpack` を `packs/` へ、`momentum_hookshot.json` を `custom_mappings/` へ配置します（`momentum_hookshot.json` を `packs/` には置かないでください）。
-2. Geyser の `config.yml` にて `enable-custom-content: true` および `force-resource-packs: true` を設定します。
+2. Geyser の `config.yml`（`config-version: 5` 以降）にある既存の `gameplay:` セクション内で、以下の2項目を `true` に変更します（※`config-version: 4` 以前と異なりルート直下ではありません。ファイル末尾への追記や `gameplay:` セクションの重複作成は行わないでください）。
+   ```yaml
+   gameplay:
+     enable-custom-content: true
+     force-resource-packs: true
+   ```
 3. Velocity（またはGeyser稼働サーバー）を再起動すると、Geyserが起動時に `custom_mappings/momentum_hookshot.json` を自動読込し、接続した統合版クライアントへカスタムアイテム定義と `.mcpack` を自動配信します。
 
 ### クレジット・使用ライブラリ
