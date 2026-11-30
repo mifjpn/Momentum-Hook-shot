@@ -1,9 +1,0 @@
-
-Oh! My Dat!: 赤石愛様
-https://github.com/Ai-Akaishi/OhMyDat
-
-Delta: BigPapi13様
-https://github.com/BigPapi13/Delta
-
-MCCMD-ForwardSpread: ちぇん様
-https://github.com/ChenCMD/MCCMD-ForwardSpread
