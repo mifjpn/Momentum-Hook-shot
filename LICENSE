@@ -1,3 +1,21 @@
+Momentum Hook-shot
+Copyright (c) 2026 mifjpn
+
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International Public License (CC BY-SA 4.0).
+
+Summary of Modifications (CC BY-SA 4.0 Section 3(a)(1)(b)):
+- Refactored and stripped down data-pack modules for Purpur 26.3 and momentum hook-shot physics.
+- Added Bedrock Edition 3D attachables, animations, build_bedrock.ps1, and GeyserMC (format_version: 2) custom item mappings.
+
+Credits & Upstream Components:
+- Delta: BigPapi13 (https://github.com/BigPapi13/Delta)
+- Oh! My Dat!: Ai-Akaishi (https://github.com/Ai-Akaishi/OhMyDat)
+- MCCMD-ForwardSpread: ChenCMD (https://github.com/ChenCMD/MCCMD-ForwardSpread)
+- Original weapon/effect/sound assets (chuzume / chuzitems / lemudcrab): Original creators under CC BY-SA 4.0
+
+=======================================================================
+
 Attribution-ShareAlike 4.0 International
 
 =======================================================================
@@ -410,7 +428,7 @@ Section 8 -- Interpretation.
 Creative Commons is not a party to its public
 licenses. Notwithstanding, Creative Commons may elect to apply one of
 its public licenses to material it publishes and in those instances
-will be considered the “Licensor.” The text of the Creative Commons
+will be considered the "Licensor." The text of the Creative Commons
 public licenses is dedicated to the public domain under the CC0 Public
 Domain Dedication. Except for the limited purpose of indicating that
 material is shared under a Creative Commons public license or as
