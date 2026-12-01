@@ -6,7 +6,7 @@
 
 ## English
 
-A lightweight, high-performance hook-shot data-pack and resource-pack suite (with Bedrock / GeyserMC cross-play support) optimized for Purpur 26.3 environments, powered by the **Delta** physics engine.
+A lightweight, high-performance hook-shot data-pack and resource-pack suite (with Bedrock / GeyserMC cross-play support) forked from **chuzume**'s CC BY-SA 4.0 work, optimized for **Purpur 26.3** servers (with **26.3 Fabric** resource-pack support), powered by the **Delta** physics engine.
 
 ### Features
 - **Momentum-based Pulling:** Uses vector calculations to instantly launch and pull you toward your hook's target while preserving smooth momentum.
@@ -52,10 +52,10 @@ Running `build_bedrock.ps1` outputs the following files directly under `bedrock/
 - **Delta:** BigPapi13 ([GitHub](https://github.com/BigPapi13/Delta))
 - **Oh! My Dat!:** Ai-Akaishi ([GitHub](https://github.com/Ai-Akaishi/OhMyDat))
 - **MCCMD-ForwardSpread:** ChenCMD ([GitHub](https://github.com/ChenCMD/MCCMD-ForwardSpread))
-- **Original Assets & Sound Namespace (`chuzume` / `chuzitems` / `lemudcrab`):** Original creators (Licensed under CC BY-SA 4.0)
+- **Original Assets & Sound Namespace (`chuzume` / `chuzitems` / `lemudcrab`):** chuzume (ちゅじゅめ) / Original creators (Licensed under CC BY-SA 4.0)
 
 ### License
-This project is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International Public License (CC BY-SA 4.0)**. See [LICENSE](./LICENSE) or [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/) for full terms.
+This project is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International Public License (CC BY-SA 4.0)**. See [LICENSE](https://github.com/mifjpn/Momentum-Hook-shot) or [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/) for full terms.
 
 **Summary of Modifications (CC BY-SA 4.0 Section 3(a)(1)(b)):**
 - Refactored and stripped down data-pack modules for Purpur 26.3 performance and momentum-based hook-shot physics.
@@ -113,10 +113,10 @@ This project is licensed under the **Creative Commons Attribution-ShareAlike 4.0
 - **Delta:** BigPapi13様 ([GitHub](https://github.com/BigPapi13/Delta))
 - **Oh! My Dat!:** 赤石愛様 ([GitHub](https://github.com/Ai-Akaishi/OhMyDat))
 - **MCCMD-ForwardSpread:** ちぇん様 ([GitHub](https://github.com/ChenCMD/MCCMD-ForwardSpread))
-- **アセット・サウンドネームスペース（`chuzume` / `chuzitems` / `lemudcrab`）:** 各原著作者様（CC BY-SA 4.0）
+- **アセット・サウンドネームスペース（`chuzume` / `chuzitems` / `lemudcrab`）:** chuzume (ちゅじゅめ) / 各原著作者様（CC BY-SA 4.0）
 
 ### ライセンス
-本プロジェクトは **クリエイティブ・コモンズ 表示 - 継承 4.0 国際 パブリック・ライセンス（CC BY-SA 4.0）** の下で提供されています。全文は [LICENSE](./LICENSE) または [https://creativecommons.org/licenses/by-sa/4.0/deed.ja](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) を参照してください。
+本プロジェクトは **クリエイティブ・コモンズ 表示 - 継承 4.0 国際 パブリック・ライセンス（CC BY-SA 4.0）** の下で提供されています。全文は [LICENSE](https://github.com/mifjpn/Momentum-Hook-shot) または [https://creativecommons.org/licenses/by-sa/4.0/deed.ja](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) を参照してください。
 
 **主な改変内容（CC BY-SA 4.0 第3条(a)(1)(b)に基づく表示）:**
 - Purpur 26.3 環境でのパフォーマンス最適化および慣性フックショット物理演算向けにデータパック構成を再構築・軽量化
